@@ -7,7 +7,7 @@ This project is a modern login page designed using HTML and CSS. It features a s
 
 Download or clone the project:
 
-git clone <your-repository-link>
+git clone https://github.com/kjwashim/TD5-CSS-Documentation.git
 
 Open the project folder:
 
