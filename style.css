@@ -1,0 +1,102 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Left Side */
+.left {
+    width: 50%;
+    background-color: #1e90ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left img {
+    width: 60%;
+}
+
+/* Right Side */
+.right {
+    width: 50%;
+    background-color: #f2f5f7;
+    padding: 80px;
+    box-sizing: border-box;
+}
+
+/* Heading */
+.right h1 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.right p {
+    color: gray;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+label {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* Inputs */
+input {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e9ecef;
+}
+
+/* Forgot Password */
+.forgot {
+    text-align: right;
+    font-size: 12px;
+    margin-bottom: 20px;
+    color: gray;
+    cursor: pointer;
+}
+
+/* Button */
+button {
+    padding: 15px;
+    background: linear-gradient(to right, #1e90ff, #007bff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Hover */
+button:hover {
+    opacity: 0.9;
+}
+
+/* Register */
+.register {
+    margin-top: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.register a {
+    color: #007bff;
+    text-decoration: none;
+}
